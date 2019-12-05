@@ -4,7 +4,10 @@ For more information on the UI services architecture:
 * [**Architecture**](https://github.com/RevatureRideShare/meta-ui/wiki/Architecture)
 
 # Angular
-A framework for developing powerful and responsive Single-Paged Applications. [**Helpful Angular resources here.**](https://angular.io/docs)
+A framework for developing powerful and responsive Single-Paged Applications. 
+## Resources: 
+* [**Angular Documentation**](https://angular.io/docs)
+* [**Http Interceptor article**](https://blog.angulartraining.com/http-interceptors-in-angular-61dcf80b6bdd)
 
 # NgRx
 NgRx is an Angular dependency that heavily works off of RxJs. It is useful for developing a persistent state throughout the Angular application where values will contain a single point of truth.
