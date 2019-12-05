@@ -19,4 +19,4 @@ NgRx is an Angular dependency that heavily works off of RxJs. It is useful for d
 # JSON Server
 JSON Server is a Javascript dependency used for creating a local, front-end database using JSON files as the storage system. It is fully RESTful, meaning you can send requests at it and expect information to be created, read, updated and deleted in a RESTful manner. It is incredibly useful for testing requests and data transfer without the need for backend.
 ## Resources:
-* [**JSON Server documentation**](https://github.com/typicode/json-server)
+* [**JSON Server Documentation**](https://github.com/typicode/json-server)
