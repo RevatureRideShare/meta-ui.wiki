@@ -9,7 +9,7 @@ A framework for developing powerful and responsive Single-Paged Applications. [*
 ### NgRx
 NgRx is an Angular dependency that heavily works off of RxJs. It is useful for developing a persistent state throughout the Angular application where values will contain a single point of truth.
 # Resources:
-* [**NgRx Documentation**]](https://ngrx.io)
+* [**NgRx Documentation**](https://ngrx.io)
 * [**Medium article on NgRx**](https://medium.com/frontend-fun/angular-ngrx-a-clean-and-clear-introduction-4ed61c89c1fc)
 * [**Redux - NgRx Development Tool**](https://www.youtube.com/watch?v=f97ICOaekNU)
 
